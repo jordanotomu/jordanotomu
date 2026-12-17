@@ -26,9 +26,9 @@ lately: distributed systems in Go, forecasting the Texas grid, and rendering vid
 
 | | role | when |
 |:--|:--|--:|
-| **Snap Inc.** <sub>San Francisco, CA</sub> | software engineering intern · iOS / Android | `May – Aug 2026` |
+| **Snap Inc.** <sub>San Francisco, CA</sub> | intern | `May – Aug 2026` |
 | **JPMorgan Chase** <sub>Plano, TX</sub> | Code for Good hackathon | `Oct 2025` |
-| **Yahoo** <sub>New York, NY</sub> | Industry Breakers program · 1 of 25 from 6,000+ | `Aug 2025` |
+| **Yahoo** <sub>New York, NY</sub> | Industry Breakers program | `Aug 2025` |
 | **Grand Prairie ISD** <sub>Grand Prairie, TX</sub> | information technology intern | `2024 – 2025` |
 
 <img src="./assets/bar-projects.svg" width="100%" alt="Projects" />
