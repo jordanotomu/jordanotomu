@@ -44,11 +44,55 @@ lately: distributed systems in Go, forecasting the Texas grid, and rendering vid
 
 <img src="./assets/bar-toolbox.svg" width="100%" alt="System Properties" />
 
-**languages** &nbsp; <kbd><img src="https://cdn.simpleicons.org/swift" height="14" alt="" />&nbsp;Swift</kbd> <kbd><img src="https://cdn.simpleicons.org/apple/_/eeeeee" height="14" alt="" />&nbsp;Objective-C</kbd> <kbd><img src="https://cdn.simpleicons.org/kotlin" height="14" alt="" />&nbsp;Kotlin</kbd> <kbd><img src="https://cdn.simpleicons.org/openjdk/_/eeeeee" height="14" alt="" />&nbsp;Java</kbd> <kbd><img src="https://cdn.simpleicons.org/typescript" height="14" alt="" />&nbsp;TypeScript</kbd> <kbd><img src="https://cdn.simpleicons.org/javascript" height="14" alt="" />&nbsp;JavaScript</kbd> <kbd><img src="https://cdn.simpleicons.org/python" height="14" alt="" />&nbsp;Python</kbd> <kbd><img src="https://cdn.simpleicons.org/go" height="14" alt="" />&nbsp;Go</kbd> <kbd><img src="https://cdn.simpleicons.org/cplusplus" height="14" alt="" />&nbsp;C++</kbd> <kbd><img src="https://cdn.simpleicons.org/postgresql" height="14" alt="" />&nbsp;SQL</kbd> <kbd><img src="https://cdn.simpleicons.org/gnubash" height="14" alt="" />&nbsp;Bash</kbd> <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" height="14" alt="" />&nbsp;PowerShell</kbd><br />
-**frameworks** &nbsp; <kbd><img src="https://cdn.simpleicons.org/swift" height="14" alt="" />&nbsp;SwiftUI</kbd> <kbd><img src="https://cdn.simpleicons.org/apple/_/eeeeee" height="14" alt="" />&nbsp;UIKit</kbd> <kbd><img src="https://cdn.simpleicons.org/react" height="14" alt="" />&nbsp;React</kbd> <kbd><img src="https://cdn.simpleicons.org/react" height="14" alt="" />&nbsp;React Native</kbd> <kbd><img src="https://cdn.simpleicons.org/nextdotjs/_/eeeeee" height="14" alt="" />&nbsp;Next.js</kbd> <kbd><img src="https://cdn.simpleicons.org/nodedotjs" height="14" alt="" />&nbsp;Node.js</kbd> <kbd><img src="https://cdn.simpleicons.org/deno/_/eeeeee" height="14" alt="" />&nbsp;Deno</kbd> <kbd><img src="https://cdn.simpleicons.org/fastapi" height="14" alt="" />&nbsp;FastAPI</kbd> <kbd><img src="https://cdn.simpleicons.org/astro" height="14" alt="" />&nbsp;Astro</kbd> <kbd><img src="https://cdn.simpleicons.org/threedotjs/_/eeeeee" height="14" alt="" />&nbsp;Three.js</kbd> <kbd><img src="https://cdn.simpleicons.org/tailwindcss" height="14" alt="" />&nbsp;Tailwind CSS</kbd> <kbd><img src="https://cdn.simpleicons.org/jest" height="14" alt="" />&nbsp;Jest</kbd> <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" height="14" alt="" />&nbsp;Playwright</kbd><br />
-**data &amp; ml** &nbsp; <kbd><img src="https://cdn.simpleicons.org/pandas" height="14" alt="" />&nbsp;pandas</kbd> <kbd><img src="https://cdn.simpleicons.org/numpy" height="14" alt="" />&nbsp;NumPy</kbd> <kbd><img src="https://cdn.simpleicons.org/scipy" height="14" alt="" />&nbsp;SciPy</kbd> <kbd><img src="https://cdn.simpleicons.org/scikitlearn" height="14" alt="" />&nbsp;scikit-learn</kbd> <kbd><img src="https://cdn.simpleicons.org/postgresql" height="14" alt="" />&nbsp;PostgreSQL</kbd> <kbd><img src="https://cdn.simpleicons.org/sqlite" height="14" alt="" />&nbsp;SQLite</kbd> <kbd><img src="https://cdn.simpleicons.org/firebase" height="14" alt="" />&nbsp;Firebase</kbd> <kbd><img src="https://cdn.simpleicons.org/supabase" height="14" alt="" />&nbsp;Supabase</kbd><br />
-**cloud &amp; devops** &nbsp; <kbd>AWS</kbd> <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="14" alt="" />&nbsp;Azure</kbd> <kbd><img src="https://cdn.simpleicons.org/docker" height="14" alt="" />&nbsp;Docker</kbd> <kbd><img src="https://cdn.simpleicons.org/linux" height="14" alt="" />&nbsp;Linux</kbd> <kbd><img src="https://cdn.simpleicons.org/git" height="14" alt="" />&nbsp;Git</kbd> <kbd><img src="https://cdn.simpleicons.org/githubactions" height="14" alt="" />&nbsp;GitHub Actions</kbd> <kbd><img src="https://cdn.simpleicons.org/vercel/_/eeeeee" height="14" alt="" />&nbsp;Vercel</kbd> <kbd><img src="https://cdn.simpleicons.org/stripe" height="14" alt="" />&nbsp;Stripe</kbd> <kbd><img src="https://cdn.simpleicons.org/xcode" height="14" alt="" />&nbsp;Xcode</kbd><br />
+<b>languages</b><br />
+<img src="https://img.shields.io/badge/Swift-F05138?style=flat&amp;logo=swift&amp;logoColor=white" alt="Swift" />
+<img src="https://img.shields.io/badge/Objective--C-438EFF?style=flat&amp;logo=apple&amp;logoColor=white" alt="Objective-C" />
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=000" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat&amp;logo=go&amp;logoColor=white" alt="Go" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/SQL-4169E1?style=flat&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&amp;logo=gnubash&amp;logoColor=white" alt="Bash" />
+<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat&amp;logo=powershell&amp;logoColor=white" alt="PowerShell" />
 
+<b>frameworks</b><br />
+<img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat&amp;logo=swift&amp;logoColor=white" alt="SwiftUI" />
+<img src="https://img.shields.io/badge/UIKit-2396F3?style=flat&amp;logo=apple&amp;logoColor=white" alt="UIKit" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/React_Native-20232A?style=flat&amp;logo=react&amp;logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Deno-000000?style=flat&amp;logo=deno&amp;logoColor=white" alt="Deno" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Astro-BC52EE?style=flat&amp;logo=astro&amp;logoColor=white" alt="Astro" />
+<img src="https://img.shields.io/badge/Three.js-000000?style=flat&amp;logo=threedotjs&amp;logoColor=white" alt="Three.js" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Jest-C21325?style=flat&amp;logo=jest&amp;logoColor=white" alt="Jest" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat&amp;logo=playwright&amp;logoColor=white" alt="Playwright" />
+
+<b>data &amp; ml</b><br />
+<img src="https://img.shields.io/badge/pandas-150458?style=flat&amp;logo=pandas&amp;logoColor=white" alt="pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat&amp;logo=scipy&amp;logoColor=white" alt="SciPy" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
+<img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat&amp;logo=firebase&amp;logoColor=white" alt="Firebase" />
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&amp;logo=supabase&amp;logoColor=white" alt="Supabase" />
+
+<b>cloud &amp; devops</b><br />
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat&amp;logo=amazonwebservices&amp;logoColor=white" alt="AWS" />
+<img src="https://img.shields.io/badge/Azure-0078D4?style=flat&amp;logo=microsoftazure&amp;logoColor=white" alt="Azure" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&amp;logo=linux&amp;logoColor=000" alt="Linux" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&amp;logo=git&amp;logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
+<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat&amp;logo=stripe&amp;logoColor=white" alt="Stripe" />
+<img src="https://img.shields.io/badge/Xcode-147EFB?style=flat&amp;logo=xcode&amp;logoColor=white" alt="Xcode" />
 <br />
 
 <img src="./assets/taskbar.svg" width="100%" alt="taskbar" />
