@@ -16,31 +16,31 @@
 
 <img src="./assets/bar-about.svg" width="100%" alt="about.txt - Notepad" />
 
-hi, i'm jordan. a cs student at the **university of houston** who spent this past summer as a **software engineering intern at snap**, shipping features in Snapchat's iOS and Android apps.
+hi, i'm jordan. a cs student at the **university of houston** who spent this past summer as a **software engineer intern at snap**, shipping features in snapchat's iOS and android apps.
 
-i like building things people actually use: a saas that grew to **$6K/mo** and got acquired, an app on the **App Store**, a hackathon-winning microgrid simulator, and the tooling behind short-form videos with **250M+ views**.
+i like building things people actually use: a saas that grew to **$6K/mo** and got acquired, an app on the **app store**, a hackathon-winning microgrid simulator, and the tooling behind short-form videos with **250M+ views**.
 
-lately: distributed systems in Go, forecasting the Texas grid, and rendering video from data.
+lately: distributed systems in Go, forecasting the texas grid, and rendering video from data.
 
 <img src="./assets/bar-experience.svg" width="100%" alt="Experience" />
 
 | | role | when |
 |:--|:--|--:|
-| **Snap Inc.** <sub>San Francisco, CA</sub> | intern | `May – Aug 2026` |
-| **JPMorgan Chase** <sub>Plano, TX</sub> | Code for Good hackathon | `Oct 2025` |
-| **Yahoo** <sub>New York, NY</sub> | Industry Breakers program | `Aug 2025` |
+| **Snap Inc.** <sub>San Francisco, CA</sub> | software engineer intern | `May – Aug 2026` |
+| **JPMorgan Chase** <sub>Plano, TX</sub> | code for good hackathon | `Oct 2025` |
+| **Yahoo** <sub>New York, NY</sub> | industry breakers program | `Aug 2025` |
 | **Grand Prairie ISD** <sub>Grand Prairie, TX</sub> | information technology intern | `2024 – 2025` |
 
 <img src="./assets/bar-projects.svg" width="100%" alt="Projects" />
 
 | | what it is | receipts |
 |:--|:--|:--|
-| <img src="./assets/folder.svg" width="16" height="16" alt="" />&nbsp;**[hourending](https://github.com/jordanotomu/hourending)** | forecasts Texas grid demand for every hour of tomorrow, issued daily before ERCOT's 14:30 deadline. Python, ridge + boosted trees, conformal ranges. | **1.80%** error vs ERCOT's **2.31%** (2022–26) · [live →](https://jordanotomu.github.io/hourending/) |
-| <img src="./assets/folder.svg" width="16" height="16" alt="" />&nbsp;**[raft98](https://github.com/jordanotomu/raft98)** | Raft key-value store with a deterministic cluster simulator, fault injection and a linearizability checker. Go. | **100K** seeded fault runs pass · 11/11 mutants caught |
-| <img src="./assets/folder.svg" width="16" height="16" alt="" />&nbsp;**[overscan](https://github.com/jordanotomu/overscan)** | renders data videos from JSON: SVG frames to ffmpeg, with a live preview studio running the same engine. TypeScript. | 176 tests · eclipse + blackout videos from real grid data |
+| <img src="./assets/folder.svg" width="16" height="16" alt="" />&nbsp;**[hourending](https://github.com/jordanotomu/hourending)** | forecasts texas grid demand for every hour of tomorrow, issued daily before ERCOT's 14:30 deadline. python, ridge + boosted trees, conformal ranges. | **1.80%** error vs ERCOT's **2.31%** (2022–26) · [live →](https://jordanotomu.github.io/hourending/) |
+| <img src="./assets/folder.svg" width="16" height="16" alt="" />&nbsp;**[raft98](https://github.com/jordanotomu/raft98)** | raft key-value store with a deterministic cluster simulator, fault injection and a linearizability checker. Go. | **100K** seeded fault runs pass · 11/11 mutants caught |
+| <img src="./assets/folder.svg" width="16" height="16" alt="" />&nbsp;**[overscan](https://github.com/jordanotomu/overscan)** | renders data videos from JSON: SVG frames to ffmpeg, with a live preview studio running the same engine. typescript. | 176 tests · eclipse + blackout videos from real grid data |
 | <img src="./assets/folder.svg" width="16" height="16" alt="" />&nbsp;**[cropmark](https://github.com/jordanotomu/cropmark)** | paste a link, see how its preview card renders and gets cropped across apps, plus the tags to fix it. Go, SSRF-guarded fetcher. | [try it →](https://cropmark-alpha.vercel.app) |
-| <img src="./assets/folder.svg" width="16" height="16" alt="" />&nbsp;**AI resume SaaS** | resume scanner + LinkedIn automation. Deno serverless backend, Stripe billing, Chrome extension. | **$6K/mo** · 500+ users · acquired |
-| <img src="./assets/folder.svg" width="16" height="16" alt="" />&nbsp;**mobile app** | cross-platform app with daily check-ins and real-time sync. React Native, Supabase, Firebase. | **4.8★** App Store · iOS + Android |
+| <img src="./assets/folder.svg" width="16" height="16" alt="" />&nbsp;**AI resume SaaS** | resume scanner + linkedin automation. deno serverless backend, stripe billing, chrome extension. | **$6K/mo** · 500+ users · acquired |
+| <img src="./assets/folder.svg" width="16" height="16" alt="" />&nbsp;**mobile app** | cross-platform app with daily check-ins and real-time sync. react native, supabase, firebase. | **4.8★** app store · iOS + android |
 
 <img src="./assets/bar-toolbox.svg" width="100%" alt="System Properties" />
 
